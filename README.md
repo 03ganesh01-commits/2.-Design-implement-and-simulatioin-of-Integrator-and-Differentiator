@@ -63,32 +63,35 @@ We get, CF = (1.59*103*10-7) / 15.9*103
  
 **INTEGRATOR:**
   **CIRCUIT DIAGRAM**
-<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/2e4a693c-20c2-4272-b27b-e1eff11cfebf" />
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/67aa0719-d284-4658-b0a1-8a00a4dfbd33" />
+
 
 
   **MODEL GRAPH:**
-  <img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/2cd7d12d-9a42-41bd-8665-cd7d9663e2dc" />
+ <img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/51fe54a6-5377-4566-bdeb-db46de50e1c2" />
+
 
 
 
   **TABULATION:**
- <img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/a96ef3a5-fb27-437a-8c8b-ad72ce8156b9" />
 
-
+  <img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/f5cfe049-3904-4e11-b477-5e2024e6d172" />
 
 
 **DIFFERENTIATOR:**
   **CIRCUIT DIAGRAM**
-  <img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/48c9df54-cd11-4125-9621-79cd08099e25" />
 
+  <img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/a6e34e5b-041f-4a87-9291-54126ecfd866" />
 
-
+ 
   **MODEL GRAPH:**
-<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/9bc73c1f-7cd4-482e-9019-91bd04402453" />
+  <img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/52d1e786-a045-4fbf-96f2-16c2e4705975" />
 
 
   **TABULATION:**
-<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/eba19297-f8f7-48c4-9da1-2cab1d455d27" />
+
+
+  <img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/164ad4fb-1521-43e8-a6bb-7c555b498093" />
 
 
  
