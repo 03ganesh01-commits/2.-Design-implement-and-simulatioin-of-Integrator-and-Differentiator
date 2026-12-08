@@ -1,4 +1,4 @@
-# 2.-Design-implement-and-simulatioin-of-Integrator-and-Differentiator
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/0cd74483-296d-4ad0-88e4-5b85fe815edb" /># 2.-Design-implement-and-simulatioin-of-Integrator-and-Differentiator
 **AIM:**
 To design , implement and simulate  an integrator and differentiator circuits
 
@@ -63,24 +63,33 @@ We get, CF = (1.59*103*10-7) / 15.9*103
  
 **INTEGRATOR:**
   **CIRCUIT DIAGRAM**
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/2e4a693c-20c2-4272-b27b-e1eff11cfebf" />
 
 
   **MODEL GRAPH:**
+  <img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/2cd7d12d-9a42-41bd-8665-cd7d9663e2dc" />
+
 
 
   **TABULATION:**
- 
+ <img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/a96ef3a5-fb27-437a-8c8b-ad72ce8156b9" />
 
-**MODEL CALCULATION:**
+
+
 
 **DIFFERENTIATOR:**
   **CIRCUIT DIAGRAM**
+  <img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/48c9df54-cd11-4125-9621-79cd08099e25" />
+
 
 
   **MODEL GRAPH:**
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/9bc73c1f-7cd4-482e-9019-91bd04402453" />
 
 
   **TABULATION:**
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/eba19297-f8f7-48c4-9da1-2cab1d455d27" />
+
 
  
 
