@@ -1,4 +1,4 @@
-<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/0cd74483-296d-4ad0-88e4-5b85fe815edb" /># 2.-Design-implement-and-simulatioin-of-Integrator-and-Differentiator
+simulatioin-of-Integrator-and-Differentiator
 **AIM:**
 To design , implement and simulate  an integrator and differentiator circuits
 
